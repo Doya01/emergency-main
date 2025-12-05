@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/custom.css" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/general.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/burger.css" />
+  <link rel="stylesheet" href="css/cards.css" />
+  <link rel="stylesheet" href="js/forms.js">
+  <link rel="stylesheet" href="js/darkmode.js">
+  <link rel="icon" type="image/png" href="img/fav.png" />
+  <link rel="stylesheet" href="https://use.typekit.net/qst1ldj.css">
+  <title>Emergency Site</title>
+</head>
+
+<body id="register">
+  <header>
+    <nav>
+      <div id="logotype-wrapper" class="logo">
+        <a href="index.html">
+          <?xml version="1.0" encoding="UTF-8"?>
+          <svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 389.01 122.56">
+            <g>
+              <rect y="16" width="389.01" height="106.56" style="fill: none;" />
+              <path
+                d="M4.5,16h6.3c8.7,0,17.2,5.5,17.2,16.2s-6.7,16.7-15.4,17.6v-2.3c5.4-1.7,8.8-6.9,8.8-15.3s-5.2-12.8-10.6-12.8v64.6h-6.3V16Z"
+                style="fill: #231f20;" />
+              <path d="M44.3,16h6.3v64.5h10.7v3.5h-17V16Z" style="fill: #231f20;" />
+              <path d="M122.8,16h5.6l13.3,52V16h4.3v68h-5.6l-13.3-52.1v52.1h-4.3V16Z" style="fill: #231f20;" />
+              <path d="M170.7,19.5h-9v-3.5h24.3v3.5h-9v64.5h-6.3V19.5Z" style="fill: #231f20;" />
+              <path
+                d="M197.69,50c0-24,4.8-34.7,13-34.7s13,10.7,13,34.7-4.8,34.7-13,34.7-13-10.7-13-34.7ZM216.9,50c0-21.4-1.7-31.1-6.2-31.1s-6.2,9.7-6.2,31.1,1.7,31.1,6.2,31.1,6.2-9.7,6.2-31.1Z"
+                style="fill: #231f20;" />
+              <path
+                d="M241.19,16h5.7c9.9,0,17.3,5.5,17.3,16.2,0,8-3.7,13.2-8.9,16.2l11.1,35.6h-6.6l-10.8-36.5c5.2-2.1,8.6-6.9,8.6-15.3s-4.7-12.8-10.1-12.8v64.6h-6.3V16Z"
+                style="fill: #231f20;" />
+              <path d="M282.39,16h6.3v68h-6.3V16Z" style="fill: #231f20;" />
+              <path
+                d="M306.99,69V16h6.3v53.6c0,7.8,2.5,11.2,6.6,11.2s6.6-3.4,6.6-11.2V16h4.3v52.8c0,10.8-4.8,15.9-11.3,15.9-7.4,0-12.5-4.9-12.5-15.7Z"
+                style="fill: #231f20;" />
+              <path d="M349.09,16h5.4l8.5,36.1,8.5-36.1h5.2v68h-6v-50l-7.5,32.2h-2.3l-7.5-31.8v49.6h-4.3V16Z"
+                style="fill: #231f20;" />
+            </g>
+            <path
+              d="M102.95,31.56c5.96,7.26,10.51,15.68,13.26,24.66,1.78,5.81,2.79,12.19.74,17.91-2.71,7.55-10.39,12.47-18.29,13.87s-16-.2-23.73-2.32c-2.4-.66-4.84-1.4-6.82-2.91-3.68-2.81-5.06-7.73-5.39-12.35-.89-12.32,4.3-24.93,13.6-33.05,3.84-3.36,8.33-5.98,11.8-9.73,3-3.24,4.69-7.23,4.81-11.64,2.03,6,5.99,10.64,10.02,15.56Z"
+              style="fill: #7ab33a;" />
+            <path d="M86.32,86.75c1.46,5.03,3.11,11.91,5.96,16.31s7.3,8.06,12.5,8.68"
+              style="fill: none; stroke: #7ab33a; stroke-miterlimit: 10; stroke-width: 5px;" />
+            <path
+              d="M84.48,76.34c-.47-7.11,3.07-12.84,5.21-19.16,1.12-3,2.2-6,3.09-9.06.81-3.05,1.8-6.21,1.32-9.39.76,3.15.04,6.46-.51,9.59-.78,3.92-1.9,7.84-2.95,11.69-1.23,5.02-3.26,10.78-2.2,15.79,0,0-3.96.55-3.96.55h0Z"
+              style="fill: #5a8b2b;" />
+          </svg>
+        </a>
+      </div>
+      <ul class="menu">
+        <li><a class="menuItem" href="instruction.html">Nærkontakt </a></li>
+        <li><a class="menuItem" href="register.html">Indberet</a></li>
+        <li><button id="toggle">Mørk</button></li>
+      </ul>
+      <button class="burger">
+        <span class="line"></span>
+        <span class="line"></span>
+        <span class="line"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>INDBERET</h1>
+    <section id="form-section" class="form-bg">
+      <article id="form-info">
+        <h2>Overskrift</h2>
+        <p>Tekst</p>
+      </article>
+      <form id="webform">
+        <form aria-label="EK signup form">
+
+          <div class="form-group">
+            <label for="first_name">First name</label>
+            <input type="text" id="first_name" name="first_name" aria-describedby="fname-error" required />
+            <p class="error-message" id="fname-error">Please enter a value</p>
+          </div>
+
+          <div class="form-group">
+            <label for="last_name">Last name</label>
+            <input type="text" id="last_name" name="last_name" aria-describedby="lname-error" required />
+            <p class="error-message" id="lname-error">Please enter a value</p>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" aria-describedby="email-error" required />
+            <p class="error-message" id="email-error">Please enter a value</p>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <p id="password-instruction">Password must be at least 8 characters</p>
+            <input type="password" id="password" name="password" aria-describedby="password-instruction password-error"
+              required />
+            <p class="error-message" id="password-error">Please enter a value</p>
+          </div>
+
+          <div class="form-group">
+            <label for="accept_terms">
+              <input type="checkbox" id="accept_terms" name="accept_terms" value="yes" aria-describedby="terms-error"
+                required />
+              Accept terms
+            </label>
+            <p class="error-message" id="terms-error">Please tick the box</p>
+          </div>
+
+          <button>Sign up</button>
+
+        </form>
+      </form>
+    </section>
+    <section id="form-summary">
+      <h2>Summary</h2>
+      <article>
+        <p class="placeholder">Opsummering</p>
+
+      </article>
+    </section>
+  </main>
+  <footer>
+    <nav class="some">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="another">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+    <nav class="yetanother">
+      <ul>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+        <li><a href="">link</a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/darkmode.js"></script>
+  <script src="js/burger.js"></script>
+  <!-- <script src="js/main.js"></script> -->
+</body>
+
+</html>
